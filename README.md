@@ -1,18 +1,56 @@
-# 💫 About Me:
-QA Engineer with 5 years of experience in Manual Testing, currently upskilling in Automation Testing using Selenium with Java. Strong in test case design, defect management, and STLC, with hands-on learning in TestNG, Maven, POM, and CI tools.
+# Hybrid Automation Testing Framework
 
+## About Me
+I am a **QA Engineer with 5 years of experience in Manual Testing**, having strong expertise in understanding requirements, test planning, test case design, execution, and defect management.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/namita-senapati-73b056218) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:namitasenapati20@gmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username= namitasenapati20-lab &theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user= namitasenapati20-lab &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username= namitasenapati20-lab &theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently, I am **upskilling in Advanced Automation Testing** by designing and implementing a **Hybrid Automation Framework** using Selenium WebDriver with Java, TestNG, and Maven, following industry best practices.
 
 ---
-[![](https://visitcount.itsvg.in/api?id= namitasenapati20-lab &icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Project Overview
+This repository contains a **Hybrid Test Automation Framework** developed as part of my automation learning journey.  
+The framework is designed to support **scalable, maintainable, and reusable automation scripts** and follows standard automation design principles.
+
+---
+
+## Framework Type
+- Hybrid Automation Framework  
+- Page Object Model (POM)  
+- Data Driven Framework  
+
+---
+
+## Technologies Used
+- Java  
+- Selenium WebDriver  
+- TestNG  
+- Maven  
+- Git & GitHub  
+
+---
+
+## Key Features
+- Page Object Model (POM) implementation for better code maintenance
+- Data-driven testing using external data sources
+- Reusable utility classes for common functionalities
+- Centralized configuration management
+- TestNG annotations and assertions
+- Maven for build, dependency, and execution management
+
+---
+
+## Framework Structure
+AdvSeleniumM42/
+├── .settings/ → IDE configuration files
+├── AdvanceReport/ → Detailed test execution reports
+├── ScreenShots/ → Screenshots captured on test failures
+├── src/
+│ ├── main/java/ → Core framework code (utilities, page objects)
+│ └── test/java/ → Test scripts
+├── test-output/ → TestNG default output folder
+├── pom.xml → Maven build and dependency management file
+├── SmokeSuite.xml → TestNG smoke test suite
+├── regression.xml → TestNG regression suite
+├── CrossBrowserParallelSuite.xml → Parallel execution suite
+├── DistributedParallelSuite.xml → Distributed parallel suite
+└── BatchExe.xml → Batch execution configuration
